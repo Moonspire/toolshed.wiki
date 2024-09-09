@@ -1,1 +1,1 @@
-[Home](https://github.com/Moonspire/toolshed/wiki) [Source](https://github.com/Moonspire/toolshed)
+[Home](https://github.com/Moonspire/toolshed/wiki) | [Source](https://github.com/Moonspire/toolshed) | [Curseforge](https://www.curseforge.com/minecraft/mc-mods/toolshed)
